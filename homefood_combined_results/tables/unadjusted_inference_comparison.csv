@@ -1,0 +1,3 @@
+"Method","Null_hypothesis","Interval_type","Estimate_kg","CI_lower_kg","CI_upper_kg","p_value"
+"Neyman normal approximation","Average effect = 0","Average-effect normal CI",5.21923076923077,3.95730545670554,6.481156081756,"<1e-04"
+"Fisher randomization","Every individual effect = 0","Constant-effect inversion (grid bracket)",5.21923076923077,3.9,6.5,"<1e-04"

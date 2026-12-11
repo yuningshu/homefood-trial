@@ -1,0 +1,4 @@
+"Model","Sum_squared_treatment_weights","Ratio_to_unadjusted"
+"Unadjusted",0.0384615384615384,1
+"Adjusted (additive)",0.0438334472233518,1.13966962780715
+"Adjusted (fully interacted)",0.0439237498242173,1.14201749542965

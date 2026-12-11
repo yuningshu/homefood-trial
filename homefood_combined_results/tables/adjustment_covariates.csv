@@ -1,0 +1,5 @@
+"Covariate","Rationale","Coding"
+"baseline_weight_kg","Starting body size may predict subsequent weight change","Continuous, kg"
+"age_years","Age may reflect recovery capacity and prognosis","Continuous, years"
+"female","Sex may reflect body composition and recovery differences","Female = 1; male = 0"
+"baseline_isnst","Baseline nutritional risk may predict later weight loss","Continuous ISNST score; higher means greater risk"

@@ -1,0 +1,4 @@
+"method","estimate_shift_kg","SE_ratio_to_unadjusted"
+"Unadjusted",0,1
+"Adjusted (additive)",-0.097390676181524,1.13679859527564
+"Adjusted (fully interacted)",-0.0606827709020408,1.11157949159189

@@ -1,0 +1,6 @@
+"Check","Value"
+"Distinct participant IDs",106
+"Observed changes agreeing with supplied change",104
+"Maximum baseline BMI discrepancy (kg/m^2)",0.16569894033967
+"Follow-up BMI discrepancies > 0.2 kg/m^2",7
+"Records removed for extreme values",0

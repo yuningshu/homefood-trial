@@ -1,0 +1,4 @@
+"Model","HC2_variance_ratio","HC2_SE_ratio","Variance_increase_percent","SE_increase_percent"
+"Unadjusted",1,1,0,0
+"Adjusted (additive)",1.29231104622067,1.13679859527564,29.2311046220665,13.6798595275639
+"Adjusted (fully interacted)",1.23560896612769,1.11157949159189,23.5608966127691,11.1579491591893
